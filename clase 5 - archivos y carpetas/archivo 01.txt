@@ -1,0 +1,8 @@
+﻿Factura F-101
+Fecha del documento   18/01/2027
+Proveedor   TecnoSur
+
+10 monitores de 27 pulgadas
+Total   RD$ 120,000.00
+
+Documento ficticio para práctica.

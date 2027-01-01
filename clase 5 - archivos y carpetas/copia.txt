@@ -1,0 +1,8 @@
+﻿Pedido P-015
+Fecha del documento   20/01/2027
+Cliente   GrupoSol
+
+8 monitores de 27 pulgadas
+Total   RD$ 128,000.00
+
+Documento ficticio para práctica.

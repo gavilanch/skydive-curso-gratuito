@@ -1,0 +1,8 @@
+﻿Pedido P-014
+Fecha del documento   16/01/2027
+Cliente   OficinaNorte
+
+5 laptops
+Total   RD$ 210,000.00
+
+Documento ficticio para práctica.

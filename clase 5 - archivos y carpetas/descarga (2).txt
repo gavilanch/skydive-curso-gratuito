@@ -1,0 +1,8 @@
+﻿Factura F-102
+Fecha del documento   18/01/2027
+Proveedor   TecnoSur
+
+15 teclados inalámbricos
+Total   RD$ 22,500.00
+
+Documento ficticio para práctica.
